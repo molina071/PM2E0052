@@ -1,3 +1,7 @@
 <resources>
     <string name="app_name">PM2E0052</string>
+    <string name="Serial_Number">Serial_Number</string>
+    <string name="Nombre">Nombre</string>
+    <string name="Descripcion">Descripcion</string>
+    <string name="Especificaciones_tecnicas">Especificaciones_tecnicas</string>
 </resources>
